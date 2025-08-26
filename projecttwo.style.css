@@ -1,0 +1,17 @@
+body {
+  background-color:Orange;  
+  background:linear-gradient(to right ,#eb9270 );  
+}
+
+b {
+  color:Red;  
+  font-size:50px;
+  font-family:Algerian;
+   text-shadow: 2px 2px 5px black;  
+}
+
+h1 {
+  color:Red;  
+  font-size:65px;
+  text-shadow: 2px 2px 5px black;
+}
